@@ -1,0 +1,31 @@
+# Python environments and caches
+.venv/
+.venv_v6/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build/package output
+build/
+dist/
+*.spec
+
+# Private runtime data (contains account DB and TLS private key)
+fyp_v6_data/
+
+# Per-user received audio
+audio/received/
+
+# Generated audio outputs
+audio/gui_stego*.wav
+audio/*_stego.wav
+audio/benchmark_stego.wav
+audio/quality_*.wav
+audio/resource_stego.wav
+audio/stego.wav
+
+# Local editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
